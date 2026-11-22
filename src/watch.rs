@@ -38,7 +38,9 @@ pub fn run(input: &Path, output: &Path, args: &crate::cli::Args) -> Result<()> {
 
     loop {
         match rx.recv() {
-            Ok(Ok(_events)) => {
+            // Both `DebouncedEventBatch::Events` and `::Rescan` (events may
+            // have been missed) mean "re-render": we rebuild everything anyway.
+            Ok(Ok(_batch)) => {
                 let includes = render_and_report(input, output, args);
                 update_watch_set(&mut debouncer, &mut watched, input, &includes);
             }

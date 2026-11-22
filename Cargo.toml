@@ -2,7 +2,7 @@
 name = "puml"
 version = "2026.11.12"
 edition = "2024"
-rust-version = "1.99.1"
+rust-version = "1.100.0"
 
 [lib]
 name = "puml"
@@ -18,7 +18,6 @@ diagram-scene = { git = "https://github.com/grahambrooks/diagram-scene", tag = "
 clap = { version = "4", features = ["derive"] }
 pest = "2"
 pest_derive = "2"
-logos = "0.16"
 svg = "0.18"
 anyhow = "1"
 thiserror = "2"
@@ -27,8 +26,8 @@ resvg = { version = "0.50", default-features = false, features = [
     "system-fonts",
     "memmap-fonts",
 ] }
-notify = "8"
-notify-debouncer-mini = "0.7"
+notify = "9"
+notify-debouncer-mini = "0.8"
 
 [dev-dependencies]
 insta = "1"
