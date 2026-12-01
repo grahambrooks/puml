@@ -2,7 +2,7 @@
 name = "puml"
 version = "2026.11.29"
 edition = "2024"
-rust-version = "1.100.0"
+rust-version = "1.100.1"
 
 [lib]
 name = "puml"
