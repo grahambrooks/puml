@@ -684,7 +684,6 @@ dependencies = [
  "clap",
  "diagram-scene",
  "insta",
- "notify",
  "notify-debouncer-mini",
  "pest",
  "pest_derive",

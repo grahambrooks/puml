@@ -26,7 +26,6 @@ resvg = { version = "0.50", default-features = false, features = [
     "system-fonts",
     "memmap-fonts",
 ] }
-notify = "9"
 notify-debouncer-mini = "0.8"
 
 [dev-dependencies]
