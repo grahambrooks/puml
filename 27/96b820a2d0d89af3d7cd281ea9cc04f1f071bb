@@ -1,0 +1,25 @@
+Cargo.lock
+  s_6a7400f05901ed::t_59d9d7caaace94 123,128,130,144,146,166,168,173,178,180,492,494,507,512,514,523,525,610,843,845,916,949,986,988,1055,1057,1099-1104,1124,1145
+Cargo.toml
+  s_6a7400f05901ed::t_95a19609bd0161 5,29-30
+rust-toolchain.toml
+  s_6a7400f05901ed::t_c795361abe75e1 3
+src/watch.rs
+  s_6a7400f05901ed::t_82db454c06f8a2 41-43
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2796b820a2d0d89af3d7cd281ea9cc04f1f071bb",
+  "prompts": {},
+  "sessions": {
+    "s_6a7400f05901ed": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4accddb7-3a70-41f9-a455-cfbc9532a65c",
+        "model": "unknown"
+      },
+      "human_author": "Graham Brooks <graham@grahambrooks.com>"
+    }
+  }
+}
